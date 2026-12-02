@@ -1,0 +1,29 @@
+{
+ "name": "Wood Rot & Termite Signs Record - Free Taster",
+ "short_name": "Timber Check",
+ "id": "/tp6831SC/",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#F7FAFD",
+ "theme_color": "#16243F",
+ "description": "8 real timber and pest checks for home buyers or owners: rot, woodworm, termites and rodents, with no-chemical prevention steps. Free, 5 minutes, no signup - from The Snag Tag.",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
